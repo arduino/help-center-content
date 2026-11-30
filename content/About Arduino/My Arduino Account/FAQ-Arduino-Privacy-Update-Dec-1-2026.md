@@ -6,6 +6,10 @@ The frequently asked questions covered in this article are focused on providing 
 
 ---
 
+- **What is changing, and why?**
+
+    We are updating the Arduino Privacy Policy to make it clearer and easier to read, particularly on mobile devices; explain more clearly when Arduino processes data for schools and other business customers; strengthen and clarify protections for children, including changes related to PRIVO’s children’s privacy certification program; update disclosures and choices required under the updated US privacy laws; and provide greater transparency and choice regarding tracking pixels in marketing emails in response to recent regulatory requirements in Italy and some other countries.
+
 - **Has Arduino changed its approach to privacy?**
 
     No. The update explains more clearly how our services already work, adds stronger commitments protecting children’s data, and provides greater transparency and choice regarding tracking pixels in marketing emails to comply with recent EU regulatory requirements. It does not materially expand the types of data we collect or the purposes for which we use it.
@@ -37,7 +41,3 @@ The frequently asked questions covered in this article are focused on providing 
 - **What is an email tracking pixel, and why does Arduino use it?**
 
     It’s a tiny invisible image in an email that tells us when the email has been opened (and, if applicable, which device or email app was used). It helps us see which emails people find useful, so we can send better ones.
-
-- **What is changing, and why?**
-
-    We are updating the Arduino Privacy Policy to make it clearer and easier to read, particularly on mobile devices; explain more clearly when Arduino processes data for schools and other business customers; strengthen and clarify protections for children, including changes related to PRIVO’s children’s privacy certification program; update disclosures and choices required under the updated US privacy laws; and provide greater transparency and choice regarding tracking pixels in marketing emails in response to recent regulatory requirements in Italy and some other countries.
