@@ -51,5 +51,3 @@ The frequently asked questions covered in this article are focused on providing 
     1. Sign in to [id.arduino.cc/security](https://id.arduino.cc/security).
     2. Find the _Privacy Settings_ section.
     3. Under _Marketing Consents_, turn off **Allow a tracking pixel and tracked links, so we can measure and improve our emails**.
-
-    Alternatively, you may withdraw your consent to receive marketing communications altogether at any time using the unsubscribe link provided in each email.
