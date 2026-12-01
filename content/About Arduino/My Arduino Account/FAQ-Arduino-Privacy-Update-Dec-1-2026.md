@@ -41,3 +41,15 @@ The frequently asked questions covered in this article are focused on providing 
 - **What is an email tracking pixel, and why does Arduino use it?**
 
     It’s a tiny invisible image in an email that tells us when the email has been opened (and, if applicable, which device or email app was used). It helps us see which emails people find useful, so we can send better ones.
+
+- **How can I opt out of tracking?**
+
+    If you don’t want tracking pixels and similar tracking technologies used in the communications we send you, you can at any time, without affecting your ability to continue receiving our communications, simply click on the dedicated link provided in the footer of our marketing emails and select the option to disable tracking. If you choose to opt out, you will continue to receive our communications, but tracking technologies will no longer be used to track your interactions with them.
+
+    You can also disable tracking from the privacy settings of your Arduino account:
+
+    1. Sign in to [id.arduino.cc/security](https://id.arduino.cc/security).
+    2. Find the _Privacy Settings_ section.
+    3. Under _Marketing Consents_, turn off **Allow a tracking pixel and tracked links, so we can measure and improve our emails**.
+
+    Alternatively, you may withdraw your consent to receive marketing communications altogether at any time using the unsubscribe link provided in each email.
