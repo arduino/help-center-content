@@ -1,5 +1,6 @@
 ---
-title: "FAQ: Arduino Privacy Update (Dec 1, 2026)"
+title: FAQ: Arduino Privacy Update (Dec 1, 2026)
+id: 32251223353500
 ---
 
 The frequently asked questions covered in this article are focused on providing essential information about the December 1, 2026 update to the Arduino Privacy Policy and what it means for you.
