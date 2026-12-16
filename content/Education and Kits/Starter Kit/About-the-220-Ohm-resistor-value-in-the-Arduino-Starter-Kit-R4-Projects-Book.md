@@ -10,4 +10,3 @@ Because a digital pin has its own internal resistance, its output voltage drops 
 
 When designing your own circuits for the UNO R4, use the 8 mA limit as your reference instead of the UNO R3's 20 mA.
 
-We will update the resistor values in the next edition of the book.
